@@ -358,3 +358,43 @@ a {
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
 }
+
+/* Consistent, full-package catalog photography. */
+.product-bag.catalog-photo {
+    width: min(100%, 360px);
+    height: auto;
+    aspect-ratio: 2 / 3;
+    object-fit: contain;
+    justify-self: center;
+    background-color: #f3eadc;
+    border: 1px solid rgba(185, 137, 46, .25);
+}
+.product-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+.product-actions .jump-button {
+    margin-top: 0;
+}
+.product-actions .brew-button {
+    background: transparent;
+    color: var(--black);
+}
+.product-actions .brew-button:hover {
+    background: var(--black);
+    color: var(--white);
+}
+.product-actions .jump-button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+@media (max-width: 800px) {
+    .product-bag.catalog-photo {
+        width: min(100%, 280px);
+    }
+    .product-actions {
+        justify-content: center;
+    }
+}
